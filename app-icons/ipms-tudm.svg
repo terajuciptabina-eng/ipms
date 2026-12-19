@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="IPMS TUDM">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06172d"/><stop offset=".58" stop-color="#0d3458"/><stop offset="1" stop-color="#17577e"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0d99b"/><stop offset="1" stop-color="#b58b3f"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#4f8cb1" stop-opacity=".28"/><stop offset="1" stop-color="#4f8cb1" stop-opacity="0"/></radialGradient>
+ </defs>
+ <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+ <circle cx="256" cy="208" r="192" fill="url(#glow)"/>
+ <path d="M256 62 390 112v112c0 96-55 166-134 216-79-50-134-120-134-216V112z" fill="#071b35" stroke="url(#gold)" stroke-width="10"/>
+ <path d="M256 91 364 132v91c0 78-42 139-108 184-66-45-108-106-108-184v-91z" fill="#0d2c4b" stroke="#d8bd7b" stroke-opacity=".6" stroke-width="3"/>
+ <path d="M169 195c31-28 59-41 87-41s56 13 87 41c-26-9-55-13-87-13s-61 4-87 13z" fill="url(#gold)"/>
+ <path d="M183 211h146M196 229h120" stroke="#e9d39a" stroke-width="7" stroke-linecap="round"/>
+ <path d="M256 116v25" stroke="#f0d99b" stroke-width="7" stroke-linecap="round"/>
+ <circle cx="256" cy="115" r="8" fill="#f0d99b"/>
+ <text x="256" y="292" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="86" font-weight="800" letter-spacing="-5" fill="#fff">IPMS</text>
+ <path d="M171 316h170" stroke="url(#gold)" stroke-width="5" stroke-linecap="round"/>
+ <text x="256" y="352" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" letter-spacing="7" fill="#e8d39d">TUDM</text>
+ <text x="256" y="386" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" letter-spacing="3.2" fill="#b9cfdf">IDENTITY &amp; PROFILE</text>
+ <path d="M104 430h304" stroke="#d9bf80" stroke-opacity=".55" stroke-width="2"/>
+ <circle cx="256" cy="430" r="5" fill="#e5cc8c"/>
+</svg>
