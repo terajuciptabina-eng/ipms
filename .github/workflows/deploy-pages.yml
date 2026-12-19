@@ -26,10 +26,17 @@ jobs:
           enablement: true
       - name: Prepare public mockup only
         run: |
-          mkdir -p dist/assets/profiles
+          sudo apt-get update
+          sudo apt-get install -y librsvg2-bin
+          mkdir -p dist/assets/profiles dist/app-icons
           cp index.html dist/index.html
           cp app.js dist/app.js
           cp assets/profiles/*.svg dist/assets/profiles/
+          cp app-icons/ipms-tudm.svg dist/app-icons/ipms-tudm.svg
+          cp manifest.webmanifest dist/manifest.webmanifest
+          rsvg-convert -w 180 -h 180 app-icons/ipms-tudm.svg -o dist/app-icons/ipms-tudm-180.png
+          rsvg-convert -w 192 -h 192 app-icons/ipms-tudm.svg -o dist/app-icons/ipms-tudm-192.png
+          rsvg-convert -w 512 -h 512 app-icons/ipms-tudm.svg -o dist/app-icons/ipms-tudm-512.png
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
